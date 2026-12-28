@@ -1,0 +1,20 @@
+name: Khela
+options:
+  bundleIdPrefix: com.pratik
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  Khela:
+    type: application
+    platform: iOS
+    sources: [Khela]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pratik.khela
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UIStatusBarHidden: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.9"
